@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etudiants xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="bibliotheque.xsd">
+
+  <etudiant>
+    <matricule>ETU-00001</matricule>
+    <nom>Sané</nom>
+    <prenom>Pape</prenom>
+    <email>pape.sane@univ.sn</email>
+    <filiere>Informatique</filiere>
+    <niveau>L2</niveau>
+  </etudiant>
+
+  <etudiant>
+    <matricule>ETU-00002</matricule>
+    <nom>Diouf</nom>
+    <prenom>Ibou</prenom>
+    <email>ibou.diouf@student.univ.sn</email>
+    <filiere>Mathématiques</filiere>
+    <niveau>L3</niveau>
+  </etudiant>
+
+  <etudiant>
+    <matricule>ETU-00003</matricule>
+    <nom>Sarr</nom>
+    <prenom>Mbaye</prenom>
+    <email>mbaye.sarr@etu.univ.sn</email>
+    <filiere>Physique</filiere>
+    <niveau>M1</niveau>
+  </etudiant>
+
+  <etudiant>
+    <matricule>ETU-00004</matricule>
+    <nom>Fall</nom>
+    <prenom>Birame</prenom>
+    <email>birame.fall@univ.sn</email>
+    <filiere>Lettres</filiere>
+    <niveau>L1</niveau>
+  </etudiant>
+
+</etudiants>

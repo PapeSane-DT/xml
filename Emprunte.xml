@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emprunts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="bibliotheque.xsd">
+
+  <emprunt>
+    <id>EMP-000001</id>
+    <isbn>978-1-4028-9462-6</isbn>
+    <matricule>ETU-00001</matricule>
+    <dateEmprunt>2025-10-20</dateEmprunt>
+    <dateRetourPrevue>2025-11-03</dateRetourPrevue>
+    <statut>EnRetard</statut>
+  </emprunt>
+
+  <emprunt>
+    <id>EMP-000002</id>
+    <isbn>978-0-262-03384-8</isbn>
+    <matricule>ETU-00002</matricule>
+    <dateEmprunt>2025-10-30</dateEmprunt>
+    <dateRetourPrevue>2025-11-13</dateRetourPrevue>
+    <statut>EnCours</statut>
+  </emprunt>
+
+  <emprunt>
+    <id>EMP-000003</id>
+    <isbn>978-2-07-040857-5</isbn>
+    <matricule>ETU-00003</matricule>
+    <dateEmprunt>2025-09-15</dateEmprunt>
+    <dateRetourPrevue>2025-09-29</dateRetourPrevue>
+    <statut>Retourné</statut>
+  </emprunt>
+
+</emprunts>

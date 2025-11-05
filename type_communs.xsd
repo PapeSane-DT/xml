@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  
+  <xs:simpleType name="ISBNType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="\d{3}-\d-\d{4}-\d{4}-\d"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+
+  <xs:simpleType name="EmailType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+ 
+  <xs:simpleType name="MatriculeType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="ETU-\d{5}"/>
+    </xs:restriction>
+  </xs:simpleType>
+ 
+  <xs:simpleType name="EmpruntIdType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="EMP-\d{6}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+
+  <xs:simpleType name="LangueType">
+    <xs:restriction base="xs:language">
+      <xs:enumeration value="fr"/>
+      <xs:enumeration value="en"/>
+      <xs:enumeration value="ar"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Catégorie -->
+  <xs:simpleType name="CategorieType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Informatique"/>
+      <xs:enumeration value="Mathématiques"/>
+      <xs:enumeration value="Physique"/>
+      <xs:enumeration value="Littérature"/>
+      <xs:enumeration value="Histoire"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+
+  <xs:simpleType name="NiveauType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="L1"/>
+      <xs:enumeration value="L2"/>
+      <xs:enumeration value="L3"/>
+      <xs:enumeration value="M1"/>
+      <xs:enumeration value="M2"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+
+  <xs:simpleType name="AnneeType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1500"/>
+      <xs:maxInclusive value="2025"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Nombre d'exemplaires 0..100 -->
+  <xs:simpleType name="ExemplairesType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="100"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Statut d'emprunt -->
+  <xs:simpleType name="StatutEmpruntType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="EnCours"/>
+      <xs:enumeration value="Retourné"/>
+      <xs:enumeration value="EnRetard"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+</xs:schema>

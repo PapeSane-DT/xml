@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- Inclut les types communs -->
+  <xs:include schemaLocation="bibliotheque.xsd"/>
+
+  <!-- Catalogue de livres -->
+  <xs:element name="catalogue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="livre" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="isbn" type="ISBNType"/>
+              <xs:element name="titre">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:minLength value="3"/>
+                    <xs:maxLength value="200"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="auteurs">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="auteur" type="xs:string" minOccurs="1" maxOccurs="5">
+                      <xs:annotation>
+                        <xs:documentation>Nom prénom (2-100 caractères)</xs:documentation>
+                      </xs:annotation>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="editeur" type="xs:string"/>
+              <xs:element name="annee" type="AnneeType"/>
+              <xs:element name="categorie" type="CategorieType"/>
+              <xs:element name="exemplaires" type="ExemplairesType"/>
+            </xs:sequence>
+            <xs:attribute name="langue" type="LangueType" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Étudiants -->
+  <xs:element name="etudiants">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="etudiant" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="matricule" type="MatriculeType"/>
+              <xs:element name="nom">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:minLength value="2"/>
+                    <xs:maxLength value="50"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="prenom">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:minLength value="2"/>
+                    <xs:maxLength value="50"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="email" type="EmailType"/>
+              <xs:element name="filiere" type="xs:string"/>
+              <xs:element name="niveau" type="NiveauType"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Emprunts -->
+  <xs:element name="emprunts">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="emprunt" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="id" type="EmpruntIdType"/>
+              <xs:element name="isbn" type="ISBNType"/>
+              <xs:element name="matricule" type="MatriculeType"/>
+              <xs:element name="dateEmprunt" type="xs:date"/>
+              <xs:element name="dateRetourPrevue" type="xs:date"/>
+              <xs:element name="statut" type="StatutEmpruntType"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
